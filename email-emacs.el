@@ -1226,16 +1226,5 @@ Also accessible as `:EmailHelp' in Evil Ex mode."
   (evil-ex-define-cmd "EmailSearch"  #'email-search)
   (evil-ex-define-cmd "EmailHelp"    #'email-help))
 
-;; ============================================================================
-;; Doom Emacs Keybindings  (SPC m ...)
-;; ============================================================================
-
-(when (fboundp 'map!)
-  (map! :leader
-        :desc "Email inbox"   "m m" #'email-open
-        :desc "Email compose" "m c" #'email-compose
-        :desc "Email folders" "m f" #'email-folders
-        :desc "Email search"  "m s" #'email-search))
-
 (provide 'email-emacs)
 ;;; email-emacs.el ends here
